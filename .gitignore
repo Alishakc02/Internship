@@ -15,6 +15,37 @@ downloads/
 eggs/
 .eggs/
 lib/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[codz]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+
+^G Get Help  ^O WriteOut  ^R Read File ^Y Prev Pg   ^K Cut Text  ^C 
+Cur Pos   
+^X Exit      ^J Justify   ^W Where is  ^V Next Pg   ^U UnCut Text^T 
+To Spell.streamlit/secrets.toml
+**/.streamlit/secrets.toml
+.env
+.DS_Store
+
+
+
 lib64/
 parts/
 sdist/
